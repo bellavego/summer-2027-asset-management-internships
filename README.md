@@ -27,15 +27,11 @@ Jump to: [Asset management (17)](#asset-management-17) · [Equity research (5)](
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+
 MBA programs are left out, and master's and PhD roles have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
-
-**25 open postings from 23 employers on our board**.
-
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-asset-management-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Asset management (17)
 
@@ -85,6 +81,12 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Role | Location | Link |
 |---|---|---|
 | Early Career Intern - Corporate Strategy - Asset Management | Atlanta, GA | [Opens Jan 1](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.locked) · [See it free](https://www.bellavego.com/sign-up?role=257e92c&utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.locked-trial) |
+
+## This list in numbers
+
+**25 open postings from 23 employers on our board**.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-asset-management-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
