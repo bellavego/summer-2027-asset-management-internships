@@ -1,8 +1,10 @@
 # Summer 2027 Asset Management and Equity Research Internships
 
+**As of January 2, 2027, 28 summer 2027 asset management and equity research internships are open and free to read here, at 23 employers, including iCapital (6), Acadian Asset Management and Aflac.** The next closing date is January 8, 2027, at CIBC and Teachers' Retirement System of Illinois; the tables also hold 1 job past its closing date.
+
 Summer 2027 asset management, investment management and equity research internships still open, for current juniors (class of 2028).
 
-**29 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-search).
+Updated once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -98,7 +100,7 @@ MBA programs are left out, and master's and PhD roles have their own section.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.trial). Free with a Google account, no card.
 
 ## Related lists
 
