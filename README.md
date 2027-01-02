@@ -2,11 +2,11 @@
 
 Summer 2027 asset management, investment management and equity research internships still open, for current juniors (class of 2028).
 
-**28 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-search).
+**29 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-account).** Free account with Google, no card. You need it to apply.
 
-**Posted since Dec 22: 6 jobs**
+**Newest free jobs**
 
 - [Early Career Intern - Corporate Strategy - Asset Management](https://www.bellavego.com/jobs/invesco-early-career-intern-corporate-strategy-asset-management-257e92c?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-free) · Invesco · Atlanta, GA · posted Dec 29
 - [Summer Internship Program 2027](https://www.bellavego.com/jobs/makena-capital-management-summer-internship-program-2027-13faf30?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-free) · Makena Capital Management · Menlo Park, CA · posted Dec 26
@@ -21,7 +21,7 @@ Summer 2027 asset management, investment management and equity research internsh
 - **Jan 29** · [Treasury Summer Internship - Investments](https://www.bellavego.com/jobs/tennessee-department-of-treasury-treasury-summer-internship-investments-8aaacfd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-closing) · Tennessee Department of Treasury · Nashville, TN
 - **Jan 31** · [2027 Global Investments Credit Research Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-credit-research-intern-fe8a8bd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.top-closing) · Aflac · New York, NY · $39K-$73K yearly rate
 
-Jump to: [Asset management (21)](#asset-management-21) · [Equity research (5)](#equity-research-5) · [Master's and PhD roles (2)](#masters-and-phd-roles-2)
+Jump to: [Asset management (22)](#asset-management-22) · [Equity research (5)](#equity-research-5) · [Master's and PhD roles (2)](#masters-and-phd-roles-2)
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Wealth Management Internships, Summer 2027, and Class of 2027 Programs](https://github.com/bellavego/wealth-management-internships-2027)
 
@@ -33,7 +33,7 @@ MBA programs are left out, and master's and PhD roles have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
 
-## Asset management (21)
+## Asset management (22)
 
 | Employer | Role | Location | Pay per year | Posted | Link |
 |---|---|---|---|---|---|
@@ -58,6 +58,7 @@ MBA programs are left out, and master's and PhD roles have their own section.
 | Syntax | [Index Analyst Intern (Summer 2027)](https://www.bellavego.com/jobs/syntax-index-analyst-intern-summer-2027-8db97e9?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.role) | New York, NY | $52K | Nov 14 | [Apply](https://www.bellavego.com/jobs/syntax-index-analyst-intern-summer-2027-8db97e9?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.apply) |
 | Acadian Asset Management | [Quantitative Investment Internship Program - Summer 2027](https://www.bellavego.com/jobs/acadian-asset-management-quantitative-investment-internship-program-summer-2027-a19610d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.role) | Boston, MA | $135K | Oct 13 | [Apply](https://www.bellavego.com/jobs/acadian-asset-management-quantitative-investment-internship-program-summer-2027-a19610d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.apply) |
 | Thornburg | [Equity Intern - Summer 2027](https://www.bellavego.com/jobs/thornburg-equity-intern-summer-2027-ecd2afe?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.role) | Santa Fe, NM |  | Sep 28 | [Apply](https://www.bellavego.com/jobs/thornburg-equity-intern-summer-2027-ecd2afe?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.apply) |
+| [KKR](https://www.bellavego.com/firms/kkr/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.firm) | [K-Star Asset-Backed Finance Investment Management Services 2027 Summer Internship](https://www.bellavego.com/jobs/kkr-k-star-asset-backed-finance-investment-management-services-2027-summer-2bcded6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.role) | Dallas, TX |  | Aug 26 | [Apply](https://www.bellavego.com/jobs/kkr-k-star-asset-backed-finance-investment-management-services-2027-summer-2bcded6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-asset-management-internships&utm_content=summer-2027-asset-management-internships.apply) |
 
 ## Equity research (5)
 
@@ -78,7 +79,7 @@ MBA programs are left out, and master's and PhD roles have their own section.
 
 ## This list in numbers
 
-**28 open postings from 23 employers on our board**.
+**29 open postings from 24 employers on our board**.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-asset-management-internships/issues/new?template=role.yml).
 
